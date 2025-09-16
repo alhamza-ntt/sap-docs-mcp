@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier
+_commit: b94e3e1
+_src_path: copier-python-template
+description: Streamlit front end for SAP Docs MCP Server
+project_name: MCP SAP docs streamlit
+project_slug: mcp_sap_docs_streamlit
+use_bat: true
+use_nox: true
+use_precommit: true
